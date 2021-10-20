@@ -1,5 +1,3 @@
-Docuflix is a clone of NetFlix. Docuflix gathers all the documentaries that you have and have not heard of. With Docuflix, a user is able to watch documentaries, add documentaries to their watch list, remove movies from watch list, sign up, log in, and log out.
-
 # Timeline
 
 ## 1. Hosting on Heroku (0.5 days)

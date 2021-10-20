@@ -46,8 +46,6 @@ Docuflix is a clone of NetFlix. Docuflix gathers all the documentaries that you 
 ## 7. Production README (0.5 days)
 
 
-***
-
 ## Bonus:
 
 - Add likes and "Not for me" button

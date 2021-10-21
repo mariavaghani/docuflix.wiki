@@ -68,13 +68,15 @@
 | column name             | data type | details                                                   |
 |-------------------------|-----------|-----------------------------------------------------------|
 | `id`                    | integer   | not null, primary key                                     |
-| `user_id`               | string    | not null, indexed, foreign key                            |
+| `user_id`               | integer   | not null, indexed, foreign key                            |
 | `profile_name`          | string    | not null, unique in scope of user_id                      |
 | `maturity_setting`      | string    | not null, inclusion in list, default all maturity ratings |
 | `autoplay_next_episode` | boolean   | not null, default "true"                                  |
 | `autoplay_preview`      | boolean   | not null, default "true"                                  |
 
--  "Kids" profile would have maturity level set up automatically
+- index on `user_id`, there could be only up to 5 rows for one user_id, including "guest" and "kids" profiles that are created automatically
+- `maturity_setting` is the property that would filter documentaries shown to particular profile. "Kids" profile would have maturity level set up automatically
+- `autoplay` properties affect whether or not documentaries would start playing automatically
 
 `my_lists`
 
@@ -83,6 +85,6 @@
 | `id`             | integer   | not null, primary key          |
 | `profile_id`     | integer   | not null, indexed, foreign key |
 | `documentary_id` | integer   | not null, indexed, foreign key |
-| `user_id`        | integer   | not null, indexed, foreign key |
 
-
+- assuming every profile_id is unique across the entire application
+- `documentary_id` should be unique in the scope of `profile_id`, one could not add more each documentary to their list more than once

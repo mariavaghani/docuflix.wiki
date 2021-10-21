@@ -89,4 +89,4 @@
 - assuming every profile_id is unique across the entire application
 - `documentary_id` should be unique in the scope of `profile_id`, one could not add more each documentary to their list more than once
 
-![Database Schema illustrations](<img src="https://raw.githubusercontent.com/mariavaghani/docuflix/main/app/assets/images/database_schema.drawio.png"/>)
+![Database Schema illustrations](<img src="https://github.com/mariavaghani/docuflix/blob/main/app/assets/images/database_schema.drawio.png?raw=true"/>)

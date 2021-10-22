@@ -25,9 +25,7 @@
 | `title`       | string    | not null                                  |
 | `description` | string    | not null                                  |
 | `year`        | integer   | not null                                  |
-| `type`        | string    | not null, inclusion in list, series/movie |
 | `rating`      | string    | not null, inclusion in list               |
-| `runtime`     | integer   | not null                                  |
 
 - `type` inclusion in list, whether it is a series or a stand alone documentary. Series would have some special display logic, since these need to list all their episodes under the card. On the other hand, we may not need this column, and treat stand alone documentaries as a series that have only one episode
 
@@ -59,6 +57,7 @@
 | `title`          | string    | not null                       |
 | `documentary_id` | integer   | not null, indexed, foreign key |
 | `description`    | string    | not null                       |
+| `runtime`        | integer   | not null                       |
 
 - this table could apply either to all documentaries, where stand alone documentaries would only have a single episode, or only type "series" would have their ids show up in this table
 - index on `documentary_id`

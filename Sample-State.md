@@ -21,7 +21,6 @@
         description: "Suicide, murder... or something else? This docuseries examines chilling truths...",
         year: 2021,
         rating:"TV-MA"
-
       }
     },
     users: {

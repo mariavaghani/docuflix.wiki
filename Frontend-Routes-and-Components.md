@@ -10,6 +10,8 @@
 * `/YourAccount`
   * `AccountSettings`
 * `/browse/genre/:genreId`
+  * `CategoryIndex`
+    * `DocumentaryPreview`
 * `/password`
   * `ChangePasswordForm`
 * `/settings/restrictions/:profileId`

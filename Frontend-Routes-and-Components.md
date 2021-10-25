@@ -1,1 +1,2 @@
-Frontend Routes and Components
+* `/`
+*   `root`

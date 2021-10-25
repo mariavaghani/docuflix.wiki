@@ -1,2 +1,29 @@
 * `/`
-  * `root`
+  * `Splash`
+* `/login`
+  * `Session Form`
+* `/browse`
+  * `NavBar`
+  * `FeaturedDocumentary`
+  * `CategoryIndex`
+    * `DocumentaryPreview`
+* `/YourAccount`
+  * `AccountSettings`
+* `/browse/genre/:genreId`
+* `/password`
+  * `ChangePasswordForm`
+* `/settings/restrictions/:profileId`
+  * `ChangeMaturityRestrictionsForm`
+* `/browse?documentaryQuery`
+  * `DocumentaryPage`
+* `/watch/80098200?trackId=trackId&tctx=tctx`
+  * `DocumentaryWatchComponent`
+* `/search?q=searchQueryString`
+  * `DocumentaryIndex`
+    * `DocumentaryPreview`
+* `/browse/my-list`
+  * `DocumentaryIndex`
+    * `DocumentaryPreview`
+* `/latest`
+  * `CategoryIndex`
+    * `DocumentaryPreview`

@@ -8,8 +8,10 @@
   * `CategoryIndex`
     * `DocumentaryPreview`
 * `/YourAccount`
+  * `NavBar`
   * `AccountSettings`
 * `/browse/genre/:genreId`
+  * `NavBar`
   * `CategoryIndex`
     * `DocumentaryPreview`
 * `/password`
@@ -21,11 +23,14 @@
 * `/watch/80098200?trackId=trackId&tctx=tctx`
   * `DocumentaryWatchComponent`
 * `/search?q=searchQueryString`
+  * `NavBar`
   * `DocumentaryIndex`
     * `DocumentaryPreview`
 * `/browse/my-list`
+  * `NavBar`
   * `DocumentaryIndex`
     * `DocumentaryPreview`
 * `/latest`
+  * `NavBar`
   * `CategoryIndex`
     * `DocumentaryPreview`

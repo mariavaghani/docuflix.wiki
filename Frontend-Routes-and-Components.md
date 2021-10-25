@@ -23,9 +23,9 @@
   * `ChangeMaturityRestrictionsForm`
 * `/browse?documentaryQuery`
   * `DocumentaryPage`
-* `/watch/80098200?trackId=trackId&tctx=tctx`
+* `/watch/:documentaryId?trackId=:trackId&tctx=:tctx`
   * `DocumentaryWatchComponent`
-* `/search?q=searchQueryString`
+* `/search?q=:searchQueryString`
   * `NavBar`
   * `DocumentaryIndex`
     * `DocumentaryPreview`

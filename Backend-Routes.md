@@ -30,4 +30,14 @@
 * `GET /api/episodes/:id` - returns an episode
 
 ### `profiles`
-### my_lists`
+
+* `GET /api/users/:id/profiles` - returns all profiles for a user
+* `GET /api/profiles/:id` - returns a profile
+* `POST /api/users/:id/profiles` - creates a profile for a user
+* `PATCH /api/profiles/:id` - updates a profile
+* `DELETE /api/profiles/:id` - deletes a user's profile
+
+### `my_lists`
+
+* `POST /api/my-lists` - adds a documentary to the list
+* `DELETE /api/my-lists/:id` - removes a documentary from the list 

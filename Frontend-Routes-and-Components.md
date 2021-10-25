@@ -7,6 +7,9 @@
   * `FeaturedDocumentary`
   * `CategoryIndex`
     * `DocumentaryPreview`
+      * `DescriptionComponent`
+      * `EpisodeIndex`
+        * `EpisodeCard`
 * `/YourAccount`
   * `NavBar`
   * `AccountSettings`

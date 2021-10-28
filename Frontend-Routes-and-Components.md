@@ -13,14 +13,13 @@
 * `/YourAccount`
   * `NavBar`
   * `AccountSettings`
-* `/browse/genre/:genreId`
+  * `ChangeMaturityRestrictionsForm`
+* `/browse/:genreId`
   * `NavBar`
   * `CategoryIndex`
     * `DocumentaryPreview`
 * `/password`
   * `ChangePasswordForm`
-* `/settings/restrictions/:profileId`
-  * `ChangeMaturityRestrictionsForm`
 * `/browse?documentaryQuery`
   * `DocumentaryPage`
 * `/watch/:documentaryId?trackId=:trackId&tctx=:tctx`

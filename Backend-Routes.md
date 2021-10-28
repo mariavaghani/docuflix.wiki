@@ -16,7 +16,7 @@
 
 ### `documentaries`
 
-* `GET /api/documentaries` - returns relevant documentaries  (filtered by `data`/`params`, selectors on frontend)
+* `GET /api/documentaries` - returns relevant documentaries, based on user ratings & maturity settings
 * `GET /api/documentaries/:id` - returns a documentary
 
 ### `genres`

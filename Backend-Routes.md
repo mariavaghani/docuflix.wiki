@@ -42,7 +42,7 @@
 * `POST /api/my-lists` - adds a documentary to the list
 * `DELETE /api/my-lists/:id` - removes a documentary from the list 
 
-### `my_lists`
+### `raitngs`
 
 * `POST /api/ratings` - adds a rating to user profile ratings
 * `PATCH /api/ratings/:id` - changes a rating

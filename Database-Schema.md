@@ -88,14 +88,14 @@
 - assuming every profile_id is unique across the entire application
 - `documentary_id` should be unique in the scope of `profile_id`, one could not add more each documentary to their list more than once
 
-`my_ratings`
+`ratings`
 
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
 | `profile_id`     | integer   | not null, indexed, foreign key |
 | `documentary_id` | integer   | not null, indexed, foreign key |
-| `value`          | boolean   | not null, indexed, foreign key |
+| `rating`         | boolean   | not null, indexed, foreign key |
 
 - a user could rate whether they like or dislike certain documentary, their search results would be updated according to the rating.
 - negative rating would remove the documentary from search results

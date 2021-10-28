@@ -7,27 +7,34 @@
         title: "History 101",
         description: "Infographics and archival footage deliver bite-size history lessons on scientific breakthroughs, social movements and world-changing discoveries.",
         year: 2020,
-        rating:"TV-14"
+        rating:"TV-14",
+        genreIds: [1, 2],
+        episodeId: [1,2]
       },
       2: {
         id: 2,
         title: "The mind explained",
         description: "Ever wonder what's happening inside your head?",
         year:2019,
-        rating:"TV-14"
+        rating:"TV-14",
+        genreIds: [1, 3],
+        episodeId: [3,4]
       },
       3: {
         id: 3,
         title: "House of Secrets: The Burari Deaths",
         description: "Suicide, murder... or something else? This docuseries examines chilling truths...",
         year: 2021,
-        rating:"TV-MA"
+        rating:"TV-MA",
+        genreIds: [2],
+        episodeId: [5]
       }
     },
     users: {
       15: {
         id: 15,
-        email: "akshay@gmail.com",       
+        email: "akshay@gmail.com",
+        profilesIds: [1, 2, 3]       
       },
     },
     profiles: {

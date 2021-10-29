@@ -21,7 +21,7 @@
 |---------------|-----------|-------------------------------------------|
 | `id`          | integer   | not null, primary key                     |
 | `title`       | string    | not null                                  |
-| `description` | string    | not null                                  |
+| `description` | text      | not null                                  |
 | `year`        | integer   | not null                                  |
 | `rating`      | string    | not null, inclusion in list               |
 
@@ -54,7 +54,7 @@
 | `id`             | integer   | not null, primary key          |
 | `title`          | string    | not null                       |
 | `documentary_id` | integer   | not null, indexed, foreign key |
-| `description`    | string    | not null                       |
+| `description`    | text      | not null                       |
 | `runtime`        | integer   | not null                       |
 
 - this table could apply either to all documentaries, where stand alone documentaries would only have a single episode, or only type "series" would have their ids show up in this table

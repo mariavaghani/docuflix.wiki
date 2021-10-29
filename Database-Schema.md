@@ -17,13 +17,13 @@
 
 `documentaries`
 
-| column name   | data type | details                                   |
-|---------------|-----------|-------------------------------------------|
-| `id`          | integer   | not null, primary key                     |
-| `title`       | string    | not null                                  |
-| `description` | text      | not null                                  |
-| `year`        | integer   | not null                                  |
-| `rating`      | string    | not null, inclusion in list               |
+| column name       | data type | details                                   |
+|-------------------|-----------|-------------------------------------------|
+| `id`              | integer   | not null, primary key                     |
+| `title`           | string    | not null                                  |
+| `description`     | text      | not null                                  |
+| `year`            | integer   | not null                                  |
+| `maturity_rating` | string    | not null, inclusion in list               |
 
 - `type` inclusion in list, whether it is a series or a stand alone documentary. Series would have some special display logic, since these need to list all their episodes under the card. On the other hand, we may not need this column, and treat stand alone documentaries as a series that have only one episode
 

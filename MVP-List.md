@@ -9,12 +9,9 @@
 - Setting up splash page from where users would be able to sign up, sign in, and sign out, as well as choose their watch profile
 - Restricting logged out users to only see the splash screen
 - Add an option for a demo user
-- Docuflix should come with preloaded watch profiles for "guest" and "kids"
-- Users should be able to manage their watch profile: create up to 3 additional profiles, edit the name, delete
-- Display error messages on sign in
 - Setting up some styling and positioning
 
-## 3. Display documentaries (3 days)
+## 3. Display documentaries (2 days)
 
 - Finalize the source of seeded data
 - Display movies on the page, separate them into categories
@@ -25,23 +22,27 @@
   - Rewind and skip forward 10 seconds
   - Ability to adjust playback speed
   - Play fullscreen mode
-  
+ 
+## 4. User Watch Profiles (1 day)
+- Docuflix should come with preloaded watch profiles for "guest" and "kids"
+- Users should be able to manage their watch profile: create up to 3 additional profiles, edit the name, delete
+- Display error messages on sign in
 
-## 4. Types of documentaries (1 day)
+## 5. Types of documentaries (1 day)
 
 - Create separate pages for each documentary type, separate multi-episode documentaries into their own category
 - Create a lightweight loading screen
 
-## 5. Search (2 days)
+## 6. Search (2 days)
 
 - Users should be able to search documentaries by title, people and category
 
-## 6. My List (1 day)
+## 7. My List (1 day)
 
 - A user should be able to add and remove documentaries from their My List from any screen if they encounter the documentary.
 - Users should be able to open their My List from navbar
 
-## 7. Production README (0.5 days)
+## 8. Production README (0.5 days)
 
 
 ## Bonus:
